@@ -8,13 +8,19 @@ Teams that model approvals and order flows in BPMN either embed a full engine su
 
 ## Installation
 
-Add the dependency to your `pom.xml`:
+The artifact is not on Maven Central yet. Build it from the source (Java 21, Maven 3.9):
+
+```bash
+git clone https://github.com/Trysac/u927-bpmn-executor-lite
+cd u927-bpmn-executor-lite
+mvn install -DskipTests
+```
 
 ```xml
 <dependency>
   <groupId>io.github.trysac</groupId>
   <artifactId>bpmn-executor-lite</artifactId>
-  <version>1.0.0</version>
+  <version>0.1.0</version>
 </dependency>
 ```
 

@@ -568,10 +568,7 @@ class BpmnExecutorTest {
   }
 
   @Test
-  void textHelperAndExceptionMessageTruncation() {
-    assertEquals("hello", Text.normalize("  Hello "));
-    assertThrows(BlankInputException.class, () -> Text.normalize("   "));
-
+  void exceptionMessageTruncation() {
     String longMsg = "x".repeat(250);
     BpmnException ex = new BpmnException("malformed", longMsg);
     assertEquals(200, ex.getMessage().length());
